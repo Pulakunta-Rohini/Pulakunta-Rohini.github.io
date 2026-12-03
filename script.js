@@ -1,7 +1,7 @@
 // PERSONALISE THESE VALUES BEFORE PUBLISHING
 const PROFILE = {
-  email: "YOUR_EMAIL@example.com",
-  linkedin: "https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/"
+  email: "rohinipulakunta22@gmail.com",
+  linkedin: "https://www.linkedin.com/in/rohinipulakunta/"
 };
 
 document.getElementById("year").textContent = new Date().getFullYear();
